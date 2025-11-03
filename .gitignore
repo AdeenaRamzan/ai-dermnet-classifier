@@ -1,0 +1,41 @@
+# ===== System & temporary files =====
+__pycache__/
+*.pyc
+*.pyo
+*.DS_Store
+*.log
+*.tmp
+
+# ===== Colab checkpoints =====
+.ipynb_checkpoints/
+
+# ===== Datasets and large outputs =====
+data/
+logs/
+training_runs/
+drive/
+*.zip
+*.tar
+*.gz
+
+# ===== Models =====
+models/*.pth
+!models/resnet50_finetuned_web_v6.pth
+
+# ===== Configs, credentials, and API keys =====
+kaggle.json
+.env
+token.txt
+secrets.txt
+credentials.json
+
+# ===== Personal or generated files =====
+*.mp4
+*.pdf
+*.gdoc
+*.docx
+*.csv
+
+# ===== Notebooks =====
+*.ipynb
+!notebooks/AI-SkinCare_clean.ipynb
